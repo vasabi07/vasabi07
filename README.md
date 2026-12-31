@@ -23,10 +23,6 @@ I've designed and built it alone since August 2025. [Code](https://github.com/va
 
 The app is paused to save cost. The portfolio has recorded runs.
 
-## Matter agent: legal drafting (in progress)
-
-Reads a lawyer's case files, drafts a reply to a legal notice, and checks each claim against the files before a lawyer sees it. The code is private. [Case study](https://portfolio-vasanthans-projects.vercel.app/work/matter-agent)
-
 ## How I work
 
 - I test agents on fixed question sets and simulated students: [evals](https://github.com/vasabi07/voxam-platform/tree/main/python/evals)
